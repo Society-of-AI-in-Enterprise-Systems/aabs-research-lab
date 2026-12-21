@@ -15,7 +15,7 @@ Every lane studies one layer of the same picture: a product's trip from LAX and 
 | Shipping out | Labels, carriers, delivery | Logistics, operations |
 | Money | Vendor payments, freight bills, profit per order, owner reports | Accounting, finance, analytics |
 
-Checkpoint, our fintech team project, lives in the money layer and has [its own repo](../checkpoint).
+Checkpoint, our fintech team project, lives in the money layer and has [its own repo](https://github.com/Society-of-AI-in-Enterprise-Systems/checkpoint).
 
 ## How a lane works
 
