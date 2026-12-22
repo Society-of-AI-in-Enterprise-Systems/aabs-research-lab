@@ -1,6 +1,6 @@
 # How to research any field
 
-*For Eric, anyone new, and anyone whose field isn't listed yet.*
+*For anyone new, and anyone whose field isn't listed yet.*
 
 Answer these eight questions and you'll know your field better than most people applying for jobs in it. Rough answers are fine.
 

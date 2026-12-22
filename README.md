@@ -15,6 +15,7 @@ Each guide covers the top people, schools, companies and startups, what to read,
 | [Accounting and audit](guides/accounting-and-audit.md) | Michael | Can an AI model find planted fraud in a ledger better than five simple rules? Count the false alarms too. |
 | [Financial management and teaching](guides/personal-finance-and-education.md) | Helian | Ask three AI tools the same 20 money questions, first worded by a beginner and then by an expert. How different is the advice? |
 | [Financial analysis](guides/financial-analysis.md) | Ivan | Give 3 AI tools the same 10 annual reports and 10 questions each. Score every answer against the real filing. |
+| [Real estate](guides/real-estate.md) | Eric | How close can AI get to the real sale price of 30 recent LA homes, and does it miss more in some neighborhoods? |
 | [Computer vision and hardware](guides/computer-vision-and-edge.md) | Jared | How close can a cheap camera get to a tape measure on 50 boxes? Compare small and large models. |
 | [Networks and cybersecurity](guides/security-and-networks.md) | David | Can a small local model spot odd traffic on a small-business network with few enough false alarms to be useful? |
 | [Fintech, web design and building](guides/payments-and-fintech.md) | Brian | Compare ACP, AP2 and x402 on one question: if an agent buys the wrong thing, who pays? |
@@ -23,7 +24,7 @@ Each guide covers the top people, schools, companies and startups, what to read,
 | [AI apps and design](guides/ai-apps-and-design.md) | Tasnia | Give 10 beginners the same small app to build with AI. What do they get stuck on, and is the result safe? |
 | [Data engineering](guides/data-engineering.md) | Robert | Does cleaning up table names and descriptions help AI write correct SQL? Measure before and after. |
 | [Industrial data](guides/industrial-data.md) | Daniel | How much does weight data differ between a scale, a label and the system, and what does that cost? Use simulated data. |
-| [Any other field](guides/any-field.md) | Eric, and anyone new | What does AI change about the job I want? |
+| [Any other field](guides/any-field.md) | Anyone new | What does AI change about the job I want? |
 
 Your name on a guide isn't an assignment. It's some info and advice to get you going. Read a different one, mix two together, or go your own way.
 
@@ -65,6 +66,7 @@ Some of the best ideas sit between two people.
 | Financial analysis + data engineering | Company reports where every number links to its source |
 | Supply chain + analytics | Predicting busy port weeks for small trucking companies |
 | Vision + industrial data | A camera and scale that catch wrong box sizes and weights |
+| Real estate + financial teaching | Helping first-time buyers understand what they're signing |
 | Payments + accounting | Rules for what an AI agent is allowed to buy |
 
 See one you like? Message that person.
