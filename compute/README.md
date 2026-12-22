@@ -1,22 +1,16 @@
-# Compute
+# Club hardware
+
+Most tracks only need a laptop. If yours needs more:
 
 | Machine | Good for | Not for |
 | --- | --- | --- |
-| DGX Spark-class machine (128 GB shared memory) | Running local AI models and agents, fine-tuning small models, anything that touches private business data | Long-running jobs that block everyone else |
-| NVIDIA Jetson Nano | One small camera or vision model at the edge (e.g. a scale-and-camera station) | Large models; anything beyond a demo |
-| School and ELAC servers | Databases, data pipelines, scheduled jobs, forecasting models | GPU-heavy training |
-| Your laptop | Notebooks, small data, rule-based code | Anything with private data you don't own |
+| DGX Spark-class machine (128 GB shared memory) | Running AI models locally, fine-tuning small ones | Long jobs that block everyone else |
+| NVIDIA Jetson Nano | One small camera or vision model | Large models |
+| School and ELAC servers | Databases, data pipelines, scheduled jobs | Training on a GPU |
 
-## Booking
+**To use one:** ask Daniel in the group chat. Say which machine, for how long, and what you're running.
 
-The compute owner controls access and keeps the booking sheet.
-
-1. Request time in the booking sheet: name, machine, hours, what you're running.
-2. Default limit: 8 hours per booking on the Spark machine. Ask for more if you need it.
-3. Clean up after yourself: stop your jobs, delete large temp files.
-4. Never store business data on a shared machine without the owner's OK.
-
-## Software notes
-
-- The DGX Spark platform uses an Arm processor. Check that a package supports Arm before you plan around it.
-- Test small first: a run on 1% of the data before the full run.
+- Test on a small sample before the full run.
+- Stop your jobs and delete big temporary files when you're done.
+- Never leave business data on a shared machine without the owner's written OK.
+- The DGX Spark uses an Arm processor, so check that your software supports Arm first.

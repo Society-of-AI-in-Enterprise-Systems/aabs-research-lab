@@ -7,3 +7,7 @@ __pycache__/
 *.pt
 *.safetensors
 data/
+
+# People's contact details never go in this public repo
+contacts*.csv
+!outreach/contacts_template.csv

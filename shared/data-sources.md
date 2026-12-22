@@ -1,12 +1,16 @@
-# Shared data sources
+# Free public data
 
-Public data any lane can use. Add to this list by pull request: name, link, what it covers, and who added it.
+A starting point, not a limit. Add your own by pull request.
 
-| Source | Covers | Layer | Added by |
-| --- | --- | --- | --- |
-| Port of Los Angeles statistics | Monthly container volumes | Inbound | |
-| Port of Long Beach statistics | Monthly container volumes | Inbound | |
-| Bureau of Transportation Statistics | US freight and air cargo data | Inbound, shipping | |
-| U.S. Census Bureau business data | Business counts and surveys by area and industry | Money, storefront | |
+| Field | Source | What it has |
+| --- | --- | --- |
+| Accounting, finance | [SEC EDGAR](https://www.sec.gov/edgar) | Annual reports and filings for US public companies |
+| Finance, economics | [FRED](https://fred.stlouisfed.org) | Interest rates, prices, jobs and other economic data |
+| Economics, careers | [Bureau of Labor Statistics](https://www.bls.gov) | Jobs, pay and prices by occupation and area |
+| Business, marketing | [U.S. Census Bureau](https://data.census.gov) | Business counts, population and income by area |
+| Local business | [City of LA open data](https://data.lacity.org) | Active businesses, permits and city services |
+| Analytics, CS | [Kaggle datasets](https://www.kaggle.com/datasets) | Practice datasets on almost anything (check who made it) |
+| Supply chain | [Bureau of Transportation Statistics](https://www.bts.gov) | US freight and air cargo |
+| Supply chain | [Port of Los Angeles](https://www.portoflosangeles.org) | Monthly container volumes |
 
-Before using any dataset, write down the date you pulled it and its license or terms of use.
+Write down the date you pulled any dataset, and check its terms of use.

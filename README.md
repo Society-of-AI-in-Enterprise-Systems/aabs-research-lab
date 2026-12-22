@@ -1,39 +1,60 @@
 # AABS Research Lab
 
-**Applied AI in Business & Society, Cal State LA.** One shared environment, one research lane per member.
+**Applied AI in Business & Society, Cal State LA.**
 
-## The shared environment: how goods and money move through LA
+Everyone picks their own question about AI in their own field. Your topic doesn't have to match anyone else's. What we share is the format: one page per person, a short weekly update, and something to show at the end.
 
-Every lane studies one layer of the same picture: a product's trip from LAX and the LA ports to a customer's door, and the money that flows back. LA is one of the busiest freight hubs in the country, so the environment sits right outside our door.
+## Start here
 
-| Layer | What happens | Example lanes |
-| --- | --- | --- |
-| Inbound | Air cargo at LAX, containers at the ports, trucks on the Alameda Corridor | Supply chain, logistics data |
-| Warehouse floor | Receiving, counting, weighing, measuring | Computer vision, sensors, robotics |
-| Systems and network | Data moving from scanners to servers to ERP | Architecture, cybersecurity |
-| Storefront | Online listings, orders, customer messages | Web, AI agents |
-| Shipping out | Labels, carriers, delivery | Logistics, operations |
-| Money | Vendor payments, freight bills, profit per order, owner reports | Accounting, finance, analytics |
+1. **Pick a question** you actually want answered. Rough is fine, and you can change it later.
+2. **Make your page.** Copy the [track template](tracks/_template/README.md) and fill in the first two sections.
+3. **Bring it to the next Monday check-in.** Two minutes: your question and why you care.
 
-Checkpoint, our fintech team project, lives in the money layer and has [its own repo](https://github.com/Society-of-AI-in-Enterprise-Systems/checkpoint).
+New to GitHub? The [no-code steps](CONTRIBUTING.md) take about 5 minutes.
 
-## How a lane works
+## What makes a good question
 
-1. **Decide** what you want to be in 3 years and which layer your field touches.
-2. **Research** what AI is doing in your field, who the top players are, and where the money is.
-3. **Talk to people** in your field (see [`outreach/`](outreach/)).
-4. **Find the money in LA:** who would pay for what you find, and roughly how much.
-5. **Find your own business** to learn from and test with.
+It names **who** it affects and **what** you would measure or compare.
 
-Each lane lives in [`lanes/<yourname>/`](lanes/). Start from [`lanes/_template/`](lanes/_template/).
+- Too big: "AI in accounting"
+- Good: "Can AI sort a small business's receipts as accurately as a bookkeeper?"
 
-## What the club provides
+## Example questions
 
-See [`compute/README.md`](compute/README.md) for hardware and how to book it.
+These only show the size of question to aim for. Use one, change one, or ignore them all.
 
-## Rules
+| Field | Example question |
+| --- | --- |
+| Accounting | Can AI spot unusual journal entries that a simple rule check misses? |
+| Finance | How often do AI tools get basic facts wrong when they summarize a company's annual report? |
+| Economics | Which LA jobs use AI the most, and is their pay changing? |
+| Business analytics | When does a simple forecast beat an AI model for a small shop's sales? |
+| Information systems | What stops a 10-person business from using the AI tools it already pays for? |
+| Computer science | How well does a small AI model running on our own hardware do against a big cloud model on one task? |
+| Cybersecurity | How easily can an AI agent be tricked by a fake email or invoice? |
+| Supply chain | Can public port data predict busy weeks ahead of time? |
 
-- No business data in this repo without the owner's written OK, and never anything private.
-- Cite your sources. Label anything simulated as simulated.
-- Post a weekly update (use the "Weekly update" issue template).
-- If you plan to publish interview results, get faculty review and research approval (IRB) first.
+## What you end up with
+
+Pick one. They all count.
+
+- **A write-up:** 2 to 4 pages, or a paper with a professor
+- **A project:** a working demo, a dashboard or an analysis
+- **A solution:** something a real business would use or pay for
+
+## Where things are
+
+| Folder | What's in it |
+| --- | --- |
+| [`tracks/`](tracks/) | One folder per person |
+| [`shared/data-sources.md`](shared/data-sources.md) | Free public data, by field |
+| [`outreach/linkedin.md`](outreach/linkedin.md) | How to reach people who work in your field |
+| [`compute/README.md`](compute/README.md) | Club hardware, if you need it |
+
+## Ground rules
+
+- **This repo is public.** Don't post names or contact details of people you talk to, or any business's private data.
+- Link your sources. If data is made up, say so.
+- Planning to publish interviews or surveys? Talk to a professor about research approval (IRB) **before** you start collecting.
+
+Checkpoint is our team project and has [its own repo](https://github.com/Society-of-AI-in-Enterprise-Systems/checkpoint). Your track here is separate from your Checkpoint role.
