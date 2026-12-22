@@ -2,6 +2,8 @@
 
 *Put together for Daniel, open to anyone. These are suggestions, not an assignment.*
 
+**Your starting point:** Air cargo, auto parts, warehouse systems and data engineering.
+
 Scanners, scales and sensors create data all day in warehouses and airports. Most of it never reaches the people making decisions.
 
 ## Why now
@@ -52,7 +54,9 @@ See [how to reach out](../outreach/linkedin.md).
 
 The MODEX and ProMat trade shows, *Modern Materials Handling*, NIST manufacturing workshops.
 
-## Ideas you could run with
+## A few ideas to get you thinking
+
+Just examples. Use one, change it, or come up with your own.
 
 | Type | Idea |
 | --- | --- |
@@ -60,9 +64,19 @@ The MODEX and ProMat trade shows, *Modern Materials Handling*, NIST manufacturin
 | Project | A tabletop station: scale, scanner, database, live dashboard. |
 | Business | Low-cost scanning and weighing setups for small warehouses. |
 
-**What I'd pick:** The tabletop station. It connects to package capture and shows every layer working.
+**Not sure where to start?** The tabletop station. It connects to package capture and shows every layer working.
 
-## Your first week
+## Other directions to explore
+
+- Robots and people working side by side
+- Predicting when a machine will break
+- A digital copy of a warehouse to test changes safely
+- Worker safety: catching strain and near misses early
+- Auto parts: matching the right part to the right car
+
+None of these fit? Even better. What do you do outside of class, and what would AI change about it?
+
+## An easy first step
 
 Draw how one scan travels from the scanner to a report. Mark every place it could get lost.
 

@@ -2,6 +2,8 @@
 
 *Put together for Robert, open to anyone. These are suggestions, not an assignment.*
 
+**Your starting point:** SQL, data cleaning and industry data analytics.
+
 Every AI project depends on clean, connected data. Data engineers build that. AI is now trying to do part of the job, and it struggles on real company data.
 
 ## Why now
@@ -55,7 +57,9 @@ See [how to reach out](../outreach/linkedin.md).
 
 The VLDB and SIGMOD conferences, the Databricks and Snowflake engineering blogs, the *Data Engineering Weekly* newsletter.
 
-## Ideas you could run with
+## A few ideas to get you thinking
+
+Just examples. Use one, change it, or come up with your own.
 
 | Type | Idea |
 | --- | --- |
@@ -63,9 +67,19 @@ The VLDB and SIGMOD conferences, the Databricks and Snowflake engineering blogs,
 | Project | An agent that finds and explains messy data, but has to ask before it changes anything. |
 | Business | Get a small business out of 12 spreadsheets and into one clean database with a simple report. |
 
-**What I'd pick:** The research idea. The result is a number, companies care about it, and it uses SQL you already know.
+**Not sure where to start?** The research idea. The result is a number, companies care about it, and it uses SQL you already know.
 
-## Your first week
+## Other directions to explore
+
+- Keeping personal data safe while still using it
+- Live data: sports, traffic, sensors or markets as they happen
+- Giving AI agents a good memory
+- Tracking where a number came from, step by step
+- Open data that helps a neighborhood or nonprofit
+
+None of these fit? Even better. What do you do outside of class, and what would AI change about it?
+
+## An easy first step
 
 Run 3 of the free Spider tasks through an AI tool and write down exactly why each failure failed.
 

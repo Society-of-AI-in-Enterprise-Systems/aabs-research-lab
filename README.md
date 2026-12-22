@@ -10,14 +10,14 @@ Your research is **yours**. It doesn't have to match anyone else's, and you don'
 
 Each guide covers the top people, schools, companies and startups, what to read, what to learn, who to interview, and ideas you could run with.
 
-| Field | Put together for | One question you could ask |
+| Field | Put together for | One example question |
 | --- | --- | --- |
 | [Accounting and audit](guides/accounting-and-audit.md) | Michael | Can an AI model find planted fraud in a ledger better than five simple rules? Count the false alarms too. |
 | [Financial management and teaching](guides/personal-finance-and-education.md) | Helian | Ask three AI tools the same 20 money questions, first worded by a beginner and then by an expert. How different is the advice? |
 | [Financial analysis](guides/financial-analysis.md) | Ivan | Give 3 AI tools the same 10 annual reports and 10 questions each. Score every answer against the real filing. |
 | [Computer vision and hardware](guides/computer-vision-and-edge.md) | Jared | How close can a cheap camera get to a tape measure on 50 boxes? Compare small and large models. |
 | [Networks and cybersecurity](guides/security-and-networks.md) | David | Can a small local model spot odd traffic on a small-business network with few enough false alarms to be useful? |
-| [Payments and fintech](guides/payments-and-fintech.md) | Brian | Compare ACP, AP2 and x402 on one question: if an agent buys the wrong thing, who pays? |
+| [Fintech, web design and building](guides/payments-and-fintech.md) | Brian | Compare ACP, AP2 and x402 on one question: if an agent buys the wrong thing, who pays? |
 | [Supply chain](guides/supply-chain.md) | Roger | What moves cargo on the Alameda Corridor up or down, and can port data predict it a few weeks out? |
 | [Business analytics](guides/business-analytics.md) | Jeanette and Chris | On small, messy sales data, how often does an AI forecast beat "same as last week"? |
 | [AI apps and design](guides/ai-apps-and-design.md) | Tasnia | Give 10 beginners the same small app to build with AI. What do they get stuck on, and is the result safe? |
@@ -25,7 +25,19 @@ Each guide covers the top people, schools, companies and startups, what to read,
 | [Industrial data](guides/industrial-data.md) | Daniel | How much does weight data differ between a scale, a label and the system, and what does that cost? Use simulated data. |
 | [Any other field](guides/any-field.md) | Eric, and anyone new | What does AI change about the job I want? |
 
-Your name on a guide isn't an assignment. Read a different one, mix two together, or go your own way.
+Your name on a guide isn't an assignment. It's some info and advice to get you going. Read a different one, mix two together, or go your own way.
+
+## There's no single way to use AI
+
+The guides are a starting line, not a fence. In any field, AI can be:
+
+- **Something you use:** to learn faster, build faster or see patterns you'd miss
+- **Something you build:** an app, an agent, a dashboard, a robot
+- **Something you test:** is it right? Is it fair? Is it safe?
+- **Something you teach:** to classmates, family or a local business
+- **Something you question:** who does it help, who does it hurt, and what should stay human?
+
+Go find out what's really going on in your field. If you end up somewhere we never listed, that's the point.
 
 ## How it works
 

@@ -2,6 +2,8 @@
 
 *Put together for Michael, open to anyone. These are suggestions, not an assignment.*
 
+**Your starting point:** Accounting, with an interest in forensic audit and economics.
+
 Auditors used to check a small sample of transactions. Software can now check all of them. The open question is which flags are real, and who is responsible when the AI is wrong.
 
 ## Why now
@@ -55,7 +57,9 @@ See [how to reach out](../outreach/linkedin.md).
 
 The journals *Review of Accounting Studies* and *Journal of Accounting Research*, the ACFE's *Report to the Nations*, CPA Practice Advisor and PCAOB announcements.
 
-## Ideas you could run with
+## A few ideas to get you thinking
+
+Just examples. Use one, change it, or come up with your own.
 
 | Type | Idea |
 | --- | --- |
@@ -63,9 +67,19 @@ The journals *Review of Accounting Studies* and *Journal of Accounting Research*
 | Project | A tool that reads a journal-entry file and explains, in plain English, why each flagged entry looks odd. |
 | Business | A monthly "books health check" for small businesses, sold through their bookkeeper. |
 
-**What I'd pick:** The research idea. It fits forensic accounting, it can use fake data, and there's a clear number at the end.
+**Not sure where to start?** The research idea. It fits forensic accounting, it can use fake data, and there's a clear number at the end.
 
-## Your first week
+## Other directions to explore
+
+- AI that explains tax rules or accounting standards in plain English
+- Economics: which accounting jobs change first, and what they turn into
+- Checking AI itself: who audits the AI?
+- Following hidden money: shell companies, fake vendors, expense fraud
+- Teaching small-business owners to read their own books
+
+None of these fit? Even better. What do you do outside of class, and what would AI change about it?
+
+## An easy first step
 
 Read the MIT summary, then ask one bookkeeper or auditor the two questions above.
 

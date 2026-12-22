@@ -2,6 +2,8 @@
 
 *Put together for Jared, open to anyone. These are suggestions, not an assignment.*
 
+**Your starting point:** Computer vision, hardware, data, local AI models and wearables.
+
 Cameras can now find, outline and measure almost any object without custom training. The challenge is making that work on a small, cheap device in a messy real place.
 
 ## Why now
@@ -55,7 +57,9 @@ See [how to reach out](../outreach/linkedin.md).
 
 The CVPR conference, arXiv's computer vision section, Hugging Face model releases, NVIDIA's developer blog.
 
-## Ideas you could run with
+## A few ideas to get you thinking
+
+Just examples. Use one, change it, or come up with your own.
 
 | Type | Idea |
 | --- | --- |
@@ -63,9 +67,19 @@ The CVPR conference, arXiv's computer vision section, Hugging Face model release
 | Project | A local AI assistant on a wearable or small camera that never sends video to the cloud. |
 | Business | A low-cost measuring station for small online sellers who overpay on shipping. |
 
-**What I'd pick:** The research idea. It feeds the club's package capture project, and *Measure Anything* leaves boxes open.
+**Not sure where to start?** The research idea. It feeds the club's package capture project, and *Measure Anything* leaves boxes open.
 
-## Your first week
+## Other directions to explore
+
+- Wearables that help people who can't see or hear well
+- Making fake training images when real ones are hard to get
+- Sports, fitness or safety cameras that keep video private
+- Robots that see and pick things up
+- How small a model can get before it stops being useful
+
+None of these fit? Even better. What do you do outside of class, and what would AI change about it?
+
+## An easy first step
 
 Measure 10 boxes by hand and with a phone photo plus Depth Anything. Write down the error.
 

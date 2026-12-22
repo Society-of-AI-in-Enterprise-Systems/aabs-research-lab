@@ -2,6 +2,8 @@
 
 *Put together for Ivan, open to anyone. These are suggestions, not an assignment.*
 
+**Your starting point:** Finance, with an interest in financial analysis and learning AI.
+
 AI can now read a 200-page annual report in seconds and draft the analysis. The hard part is knowing when it's wrong.
 
 ## Why now
@@ -55,7 +57,9 @@ See [how to reach out](../outreach/linkedin.md).
 
 SSRN's finance papers, arXiv's quantitative finance section, the CFA Institute's research pages, and earnings season itself.
 
-## Ideas you could run with
+## A few ideas to get you thinking
+
+Just examples. Use one, change it, or come up with your own.
 
 | Type | Idea |
 | --- | --- |
@@ -63,9 +67,19 @@ SSRN's finance papers, arXiv's quantitative finance section, the CFA Institute's
 | Project | A one-page company report builder where every number links back to the filing it came from. |
 | Business | Simple monthly reports for small businesses: where cash went, what changed, what to watch. |
 
-**What I'd pick:** The research idea. The data is free on SEC EDGAR, you don't need code to start, and employers will understand it right away.
+**Not sure where to start?** The research idea. The data is free on SEC EDGAR, you don't need code to start, and employers will understand it right away.
 
-## Your first week
+## Other directions to explore
+
+- Reading the mood of earnings calls
+- Finding risks companies bury in the fine print
+- AI for real estate, sports or entertainment finance
+- Valuing the AI companies themselves: who makes money and who burns it?
+- How AI changes what a first-year analyst does all day
+
+None of these fit? Even better. What do you do outside of class, and what would AI change about it?
+
+## An easy first step
 
 Pick one company you like. Ask an AI tool 5 questions about its 10-K and check each answer by hand.
 

@@ -2,6 +2,8 @@
 
 *Put together for Tasnia, open to anyone. These are suggestions, not an assignment.*
 
+**Your starting point:** Information systems and building apps with AI.
+
 Almost anyone can build an app with AI now. So the skill that matters is knowing what to build, and making it something people trust and keep using.
 
 ## Why now
@@ -54,7 +56,9 @@ See [how to reach out](../outreach/linkedin.md).
 
 The CHI conference (the top one for this field), Product Hunt, the changelogs of the tools you use.
 
-## Ideas you could run with
+## A few ideas to get you thinking
+
+Just examples. Use one, change it, or come up with your own.
 
 | Type | Idea |
 | --- | --- |
@@ -62,9 +66,19 @@ The CHI conference (the top one for this field), Product Hunt, the changelogs of
 | Project | Three versions of one AI warning screen, tested to see which one people understand and act on. |
 | Business | Simple custom tools for small businesses, built in a week with the owner in the room. |
 
-**What I'd pick:** The beginner study. The well-known tests used experienced developers, so there's room for something new.
+**Not sure where to start?** The beginner study. The well-known tests used experienced developers, so there's room for something new.
 
-## Your first week
+## Other directions to explore
+
+- Apps for parents, students, seniors or people who don't speak English at home
+- AI agents that handle a boring task from start to finish
+- Voice-first apps with no screen
+- Making AI tools work for people with disabilities
+- What makes people trust an app, or quit it
+
+None of these fit? Even better. What do you do outside of class, and what would AI change about it?
+
+## An easy first step
 
 Watch one friend use an AI app for 10 minutes without helping. Write down every time they hesitate.
 

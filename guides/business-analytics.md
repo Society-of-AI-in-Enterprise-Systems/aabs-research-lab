@@ -2,6 +2,8 @@
 
 *Put together for Jeanette and Chris, open to anyone. These are suggestions, not an assignment.*
 
+**Your starting point:** Business analytics, AI and turning data into decisions.
+
 AI can build a chart or a forecast in seconds. The value has moved to asking the right question and knowing whether the answer holds up.
 
 ## Why now
@@ -55,7 +57,9 @@ See [how to reach out](../outreach/linkedin.md).
 
 The *Harvard Data Science Review*, Kaggle competitions, Hugging Face releases, company data blogs.
 
-## Ideas you could run with
+## A few ideas to get you thinking
+
+Just examples. Use one, change it, or come up with your own.
 
 | Type | Idea |
 | --- | --- |
@@ -63,9 +67,19 @@ The *Harvard Data Science Review*, Kaggle competitions, Hugging Face releases, c
 | Project | A dashboard a shop owner understands in 10 seconds, tested on 5 real people with a timer. |
 | Business | A weekly "what to reorder" message for small shops. |
 
-**What I'd pick:** **Jeanette:** the forecast comparison, which leads toward models. **Chris:** the 10-second dashboard, which is beginner-friendly and builds a portfolio. You could use the same dataset.
+**Not sure where to start?** **Jeanette:** the forecast comparison, which leads toward models. **Chris:** the 10-second dashboard, which is beginner-friendly and builds a portfolio. You could use the same dataset.
 
-## Your first week
+## Other directions to explore
+
+- Marketing: what makes customers come back?
+- Sports, music or movie data
+- City data: rent, transit, safety or parks in your neighborhood
+- People data: why employees leave, and how to study that fairly
+- Catching charts and AI answers that mislead people
+
+None of these fit? Even better. What do you do outside of class, and what would AI change about it?
+
+## An easy first step
 
 Find one sales dataset on Kaggle. Forecast next week with a simple average and write down how wrong it was.
 

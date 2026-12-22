@@ -2,6 +2,8 @@
 
 *Put together for David, open to anyone. These are suggestions, not an assignment.*
 
+**Your starting point:** Computer science, networks, cybersecurity and machine learning.
+
 Two problems meet here: using machine learning to catch attacks, and stopping people from attacking the AI itself.
 
 ## Why now
@@ -56,7 +58,9 @@ See [how to reach out](../outreach/linkedin.md).
 
 The USENIX Security, IEEE S&P and NDSS conferences, arXiv's cryptography and security section, OWASP's AI projects.
 
-## Ideas you could run with
+## A few ideas to get you thinking
+
+Just examples. Use one, change it, or come up with your own.
 
 | Type | Idea |
 | --- | --- |
@@ -64,9 +68,19 @@ The USENIX Security, IEEE S&P and NDSS conferences, arXiv's cryptography and sec
 | Project | Run AgentDojo against small models on our own hardware and publish the scores. |
 | Business | A simple AI and network safety check for small offices that just started using AI tools. |
 
-**What I'd pick:** The AgentDojo project. The test already exists, our hardware can run it, and the results could grow into a thesis.
+**Not sure where to start?** The AgentDojo project. The test already exists, our hardware can run it, and the results could grow into a thesis.
 
-## Your first week
+## Other directions to explore
+
+- Deepfakes and voice scams: can people or software catch them?
+- How AI agents should prove who they are
+- Keeping private data out of AI models
+- Using AI to find bugs in code before attackers do
+- Designing networks for buildings full of AI devices
+
+None of these fit? Even better. What do you do outside of class, and what would AI change about it?
+
+## An easy first step
 
 Read *Outside the Closed World* and list its three strongest reasons ML fails here.
 
