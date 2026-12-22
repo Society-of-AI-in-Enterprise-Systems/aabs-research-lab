@@ -1,60 +1,70 @@
-# AABS Research Lab
+# Welcome to the AABS Research Lab
 
-**Applied AI in Business & Society, Cal State LA.**
+**Applied AI in Business & Society, Cal State LA**
 
-Everyone picks their own question about AI in their own field. Your topic doesn't have to match anyone else's. What we share is the format: one page per person, a short weekly update, and something to show at the end.
+AI is changing every field, including yours. This is where you figure out how, get ahead of it, and find something worth building.
 
-## Start here
+Your research is **yours**. It doesn't have to match anyone else's, and you don't need to be an expert or know how to code. Just start with what you're curious about.
 
-1. **Pick a question** you actually want answered. Rough is fine, and you can change it later.
-2. **Make your page.** Copy the [track template](tracks/_template/README.md) and fill in the first two sections.
-3. **Bring it to the next Monday check-in.** Two minutes: your question and why you care.
+## Find your guide
 
-New to GitHub? The [no-code steps](CONTRIBUTING.md) take about 5 minutes.
+Each guide covers the top people, schools, companies and startups, what to read, what to learn, who to interview, and ideas you could run with.
 
-## What makes a good question
+| Field | Put together for | One question you could ask |
+| --- | --- | --- |
+| [Accounting and audit](guides/accounting-and-audit.md) | Michael | Can an AI model find planted fraud in a ledger better than five simple rules? Count the false alarms too. |
+| [Financial management and teaching](guides/personal-finance-and-education.md) | Helian | Ask three AI tools the same 20 money questions, first worded by a beginner and then by an expert. How different is the advice? |
+| [Financial analysis](guides/financial-analysis.md) | Ivan | Give 3 AI tools the same 10 annual reports and 10 questions each. Score every answer against the real filing. |
+| [Computer vision and hardware](guides/computer-vision-and-edge.md) | Jared | How close can a cheap camera get to a tape measure on 50 boxes? Compare small and large models. |
+| [Networks and cybersecurity](guides/security-and-networks.md) | David | Can a small local model spot odd traffic on a small-business network with few enough false alarms to be useful? |
+| [Payments and fintech](guides/payments-and-fintech.md) | Brian | Compare ACP, AP2 and x402 on one question: if an agent buys the wrong thing, who pays? |
+| [Supply chain](guides/supply-chain.md) | Roger | What moves cargo on the Alameda Corridor up or down, and can port data predict it a few weeks out? |
+| [Business analytics](guides/business-analytics.md) | Jeanette and Chris | On small, messy sales data, how often does an AI forecast beat "same as last week"? |
+| [AI apps and design](guides/ai-apps-and-design.md) | Tasnia | Give 10 beginners the same small app to build with AI. What do they get stuck on, and is the result safe? |
+| [Data engineering](guides/data-engineering.md) | Robert | Does cleaning up table names and descriptions help AI write correct SQL? Measure before and after. |
+| [Industrial data](guides/industrial-data.md) | Daniel | How much does weight data differ between a scale, a label and the system, and what does that cost? Use simulated data. |
+| [Any other field](guides/any-field.md) | Eric, and anyone new | What does AI change about the job I want? |
 
-It names **who** it affects and **what** you would measure or compare.
+Your name on a guide isn't an assignment. Read a different one, mix two together, or go your own way.
 
-- Too big: "AI in accounting"
-- Good: "Can AI sort a small business's receipts as accurately as a bookkeeper?"
+## How it works
 
-## Example questions
+1. **Explore.** Read your guide and open one paper or article from it.
+2. **Talk to someone** who does the job. [Here's what to say](outreach/linkedin.md).
+3. **Pick a question** you want answered. You can change it later.
+4. **Make your page** from the [template](tracks/_template/README.md). [No coding needed](CONTRIBUTING.md).
+5. **Share at Monday's check-in:** one thing you learned and one thing you're curious about.
 
-These only show the size of question to aim for. Use one, change one, or ignore them all.
+## Where it can take you
 
-| Field | Example question |
+- **A deep understanding of your field**, which is worth it even if you stop there
+- **A research paper**, maybe with a professor
+- **A project** to show employers
+- **A business solution** that a local business would use or pay for
+
+## Where fields cross
+
+Some of the best ideas sit between two people.
+
+| Mix | Idea |
 | --- | --- |
-| Accounting | Can AI spot unusual journal entries that a simple rule check misses? |
-| Finance | How often do AI tools get basic facts wrong when they summarize a company's annual report? |
-| Economics | Which LA jobs use AI the most, and is their pay changing? |
-| Business analytics | When does a simple forecast beat an AI model for a small shop's sales? |
-| Information systems | What stops a 10-person business from using the AI tools it already pays for? |
-| Computer science | How well does a small AI model running on our own hardware do against a big cloud model on one task? |
-| Cybersecurity | How easily can an AI agent be tricked by a fake email or invoice? |
-| Supply chain | Can public port data predict busy weeks ahead of time? |
+| Accounting + security | Can a fake invoice trick an AI agent into paying it? |
+| Financial teaching + app design | A money coach that explains things in English and Spanish |
+| Financial analysis + data engineering | Company reports where every number links to its source |
+| Supply chain + analytics | Predicting busy port weeks for small trucking companies |
+| Vision + industrial data | A camera and scale that catch wrong box sizes and weights |
+| Payments + accounting | Rules for what an AI agent is allowed to buy |
 
-## What you end up with
+See one you like? Message that person.
 
-Pick one. They all count.
+## More help
 
-- **A write-up:** 2 to 4 pages, or a paper with a professor
-- **A project:** a working demo, a dashboard or an analysis
-- **A solution:** something a real business would use or pay for
-
-## Where things are
-
-| Folder | What's in it |
-| --- | --- |
-| [`tracks/`](tracks/) | One folder per person |
-| [`shared/data-sources.md`](shared/data-sources.md) | Free public data, by field |
-| [`outreach/linkedin.md`](outreach/linkedin.md) | How to reach people who work in your field |
-| [`compute/README.md`](compute/README.md) | Club hardware, if you need it |
+- [Free public data](shared/data-sources.md), by field
+- [Club hardware](compute/README.md), if you need more than a laptop
+- [Checkpoint](https://github.com/Society-of-AI-in-Enterprise-Systems/checkpoint), our team project. It's separate from your research here.
 
 ## Ground rules
 
-- **This repo is public.** Don't post names or contact details of people you talk to, or any business's private data.
+- **This page is public.** Don't post names or contact details of people you interview, or any business's private data.
 - Link your sources. If data is made up, say so.
-- Planning to publish interviews or surveys? Talk to a professor about research approval (IRB) **before** you start collecting.
-
-Checkpoint is our team project and has [its own repo](https://github.com/Society-of-AI-in-Enterprise-Systems/checkpoint). Your track here is separate from your Checkpoint role.
+- Planning to publish interviews or surveys? Talk to a professor about research approval (IRB) **before** you start.

@@ -1,44 +1,53 @@
 # My question goes here
 
 **Name:**
-**Major / field:**
+**Field:**
 
-## 1. My question
+*Fill in parts 1 and 2 first. The rest comes as you go. Your [field guide](../../guides/) can help with all of it.*
 
-One sentence. Who does it affect, and what would I measure or compare?
+## 1. What I'm curious about
 
-## 2. Why I care
+My question, or a few I'm choosing between:
 
-The job, class, business or problem this connects to:
+## 2. Why it matters to me
 
-*Stop here for your first check-in. Fill in the rest as you go.*
+The job, business or problem this connects to:
 
-## 3. What's already out there
+## 3. My field right now
 
-Three to five articles, papers or tools. One line each on what it says, with a link.
+- **How AI is changing it:**
+- **People I'm following:**
+- **Schools and companies leading it:**
+- **What I need to learn:**
 
-1.
-2.
-3.
+## 4. What I've read
 
-## 4. How I'll find out
+| Link | What it found | What it didn't answer |
+| --- | --- | --- |
+| | | |
 
-The data I'll use, the people I'll talk to, or the thing I'll build and test:
+## 5. Who I've talked to
 
-## 5. What I'm making
+*Job titles only, no names. This page is public.*
 
-Write-up, project or solution? What will it look like when it's done?
+| Date | Role | Biggest thing I learned |
+| --- | --- | --- |
+| | | |
 
-## 6. What I found
+## 6. The opening I see
 
-At least one number or one clear before-and-after:
+What's missing, broken or too expensive for most people:
+
+## 7. What I'm making
+
+A paper, a project, a business solution, or a clear write-up of what I learned:
+
+## 8. What I found
+
+With at least one number or a clear before-and-after:
 
 ## Weekly log
 
 | Date | What I did | What's next | Stuck on |
 | --- | --- | --- | --- |
 | | | | |
-
-## Optional: could this make money?
-
-Who would pay for it, for what, and about how much?
