@@ -18,7 +18,7 @@ Each guide covers the top people, schools, companies and startups, what to read,
 | [Real estate](guides/real-estate.md) | Eric | How close can AI get to the real sale price of 30 recent LA homes, and does it miss more in some neighborhoods? |
 | [Computer vision and hardware](guides/computer-vision-and-edge.md) | Jared | How close can a cheap camera get to a tape measure on 50 boxes? Compare small and large models. |
 | [Networks and cybersecurity](guides/security-and-networks.md) | David | Can a small local model spot odd traffic on a small-business network with few enough false alarms to be useful? |
-| [Fintech, web design and building](guides/payments-and-fintech.md) | Brian | Compare ACP, AP2 and x402 on one question: if an agent buys the wrong thing, who pays? |
+| [Fintech, web design and building](guides/payments-and-fintech.md) | Brian | Can a website make a small business's money easy to understand at a glance? Or can you fly a drone with plain English? |
 | [Supply chain](guides/supply-chain.md) | Roger | What moves cargo on the Alameda Corridor up or down, and can port data predict it a few weeks out? |
 | [Business analytics](guides/business-analytics.md) | Jeanette and Chris | On small, messy sales data, how often does an AI forecast beat "same as last week"? |
 | [AI apps and design](guides/ai-apps-and-design.md) | Tasnia | Give 10 beginners the same small app to build with AI. What do they get stuck on, and is the result safe? |
